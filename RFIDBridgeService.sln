@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RFIDBridgeService", "RFIDBridgeService\RFIDBridgeService.csproj", "{9B42C2AE-0E5B-4C1D-950C-1647B271A845}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B42C2AE-0E5B-4C1D-950C-1647B271A845}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B42C2AE-0E5B-4C1D-950C-1647B271A845}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B42C2AE-0E5B-4C1D-950C-1647B271A845}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B42C2AE-0E5B-4C1D-950C-1647B271A845}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9A9057D-464A-4DDC-8133-B5A4F703F57D}
+	EndGlobalSection
+EndGlobal
